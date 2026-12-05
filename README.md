@@ -87,4 +87,4 @@
 Open to DS/ML/AI roles, research collabs, and interesting conversations about building things that actually work in prod. Hit me up.
 
 > 🔄 Last updated: 2026-04-14 UTC
-<!--START_SECTION:updated-->2026-12-04 15:40:16 UTC<!--END_SECTION:updated-->
+<!--START_SECTION:updated-->2026-12-05 16:05:46 UTC<!--END_SECTION:updated-->
